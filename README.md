@@ -1,127 +1,130 @@
 # FPS Monitor
 
-A lightweight application for monitoring FPS and PC hardware performance in real time.
-
-FPS Monitor helps you track gaming performance, monitor CPU and GPU temperatures, and keep an eye on video memory usage.
-
-## Screenshots
-
-![Main window](Screenshots/main-window.png)
-
-![FPS graph](Screenshots/fps-graph.png)
-
-![Color themes](Screenshots/themes.png)
+**FPS Monitor** is a lightweight Windows application for monitoring game performance and hardware in real time.
 
 ## Features
 
-- **FPS Monitoring** — track frames per second in games.
-- **CPU Temperature** — monitor processor temperature.
-- **GPU Temperature** — monitor graphics card temperature.
-- **VRAM Usage** — track video memory usage.
-- **FPS Graph** — view FPS changes over time.
-- **Low FPS Tracking** — monitor low FPS values.
-- **Customizable Themes** — choose between several interface colors.
-- **Game Detection** — automatically detect the active application.
+- Real-time FPS monitoring
+- CPU temperature monitoring
+- GPU temperature monitoring
+- VRAM usage monitoring
+- Real-time FPS graph
+- FPS drop tracking
+- Automatic detection of the currently running game
+- Multiple color themes
+- Simple and compact interface
 
-## Requirements
+## Screenshots
 
-- Windows 10 or Windows 11 (64-bit).
-- Administrator privileges.
-- Compatible hardware monitoring support.
+### Main window
+
+![FPS Monitor main window](Screenshots/main-window.png)
+
+### Installer
+
+![FPS Monitor installer](Screenshots/setup.png)
+
+## System Requirements
+
+- Windows 10 or Windows 11 (64-bit)
+- Administrator privileges
 
 ## Installation
 
-1. Open the [Releases](https://github.com/tem44ikk/FreeFpsMonitor/releases) page.
-2. Download `FPS-Monitor-Setup.exe` from the latest release.
-3. Run the installer and follow the instructions.
+1. Download `FPS-Monitor-Setup.exe` from the [Releases](https://github.com/tem44ikk/FreeFpsMonitor/releases) page.
+2. Run the installer.
+3. Follow the installation instructions.
 4. Launch FPS Monitor.
 
-## Technologies Used
+## Technologies
 
 - C#
-- WPF
 - .NET 8
-- PresentMon
+- WPF
 - LibreHardwareMonitor
+- PresentMon
 
 ## Third-Party Components
 
-FPS Monitor uses the following third-party components:
+FPS Monitor uses third-party components. Their license information is available in:
 
-- [PresentMon](https://github.com/GameTechDev/PresentMon) — MIT License.
-- [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) — Mozilla Public License 2.0.
-
-See `THIRD-PARTY-NOTICES.txt` and the accompanying license files for details.
+- `PresentMon-LICENSE.txt`
+- `LibreHardwareMonitor-LICENSE.txt`
+- `THIRD-PARTY-NOTICES.txt`
 
 ## License
 
 FPS Monitor is distributed under a proprietary license.
 
-The application is free to use. Redistribution of the application and its installer on third-party websites requires the author's permission.
+The application is free to use. Redistribution of the application on third-party websites requires the author's prior written permission.
 
-See [LICENSE.txt](LICENSE.txt) for the full license.
+See [LICENSE.txt](LICENSE.txt) for the full license text.
 
 ---
 
-# FPS Monitor (Русская версия)
+# FPS Monitor
 
-Лёгкая программа для мониторинга FPS и характеристик оборудования компьютера в реальном времени.
-
-FPS Monitor позволяет отслеживать производительность игр, контролировать температуру процессора и видеокарты, а также следить за использованием видеопамяти.
-
-## Скриншоты
-
-![Главное окно](Screenshots/main-window.png)
-
-![График FPS](Screenshots/fps-graph.png)
-
-![Цветовые темы](Screenshots/themes.png)
+**FPS Monitor** — это лёгкая программа для мониторинга производительности игр и аппаратного обеспечения в реальном времени.
 
 ## Возможности
 
-- **Мониторинг FPS** — отображение количества кадров в секунду в играх.
-- **Температура процессора** — мониторинг температуры CPU.
-- **Температура видеокарты** — мониторинг температуры GPU.
-- **Использование VRAM** — отслеживание занятой видеопамяти.
-- **График FPS** — отображение изменения частоты кадров в реальном времени.
-- **Отслеживание низкого FPS** — контроль просадок производительности.
-- **Цветовые темы** — несколько вариантов оформления интерфейса.
-- **Определение игры** — автоматическое распознавание активного приложения.
+- Отображение FPS в реальном времени
+- Мониторинг температуры процессора
+- Мониторинг температуры видеокарты
+- Отслеживание использования видеопамяти (VRAM)
+- График изменения FPS в реальном времени
+- Отслеживание просадок FPS
+- Автоматическое определение запущенной игры
+- Несколько цветовых тем оформления
+- Простой и компактный интерфейс
+
+## Скриншоты
+
+### Главное окно программы
+
+![Главное окно FPS Monitor](Screenshots/main-window.png)
+
+### Установщик
+
+![Установщик FPS Monitor](Screenshots/setup.png)
 
 ## Системные требования
 
-- Windows 10 или Windows 11 (64-разрядная версия).
-- Права администратора.
-- Совместимое оборудование с поддержкой мониторинга.
+- Windows 10 или Windows 11 (64-разрядная версия)
+- Наличие прав администратора
 
 ## Установка
 
 1. Перейдите на страницу [Releases](https://github.com/tem44ikk/FreeFpsMonitor/releases).
-2. Скачайте `FPS-Monitor-Setup.exe` из последнего релиза.
-3. Запустите установщик и следуйте его инструкциям.
-4. Запустите FPS Monitor.
+2. Скачайте файл `FPS-Monitor-Setup.exe`.
+3. Запустите установщик.
+4. Следуйте инструкциям мастера установки.
+5. Запустите FPS Monitor.
 
 ## Используемые технологии
 
 - C#
-- WPF
 - .NET 8
-- PresentMon
+- WPF
 - LibreHardwareMonitor
+- PresentMon
 
 ## Сторонние компоненты
 
-В программе используются следующие сторонние компоненты:
+FPS Monitor использует сторонние программные компоненты. Информация об их лицензиях находится в файлах:
 
-- [PresentMon](https://github.com/GameTechDev/PresentMon) — лицензия MIT.
-- [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) — Mozilla Public License 2.0.
-
-Подробнее см. `THIRD-PARTY-NOTICES.txt` и сопроводительные файлы лицензий.
+- `PresentMon-LICENSE.txt`
+- `LibreHardwareMonitor-LICENSE.txt`
+- `THIRD-PARTY-NOTICES.txt`
 
 ## Лицензия
 
 FPS Monitor распространяется на условиях собственной проприетарной лицензии.
 
-Программа бесплатна для использования. Распространение программы и установщика на сторонних сайтах допускается только с разрешения автора.
+Программа бесплатна для использования. Распространение программы на сторонних сайтах допускается только с предварительного письменного разрешения автора.
 
-Полные условия приведены в файле [LICENSE.txt](LICENSE.txt).
+Полный текст лицензии находится в файле [LICENSE.txt](LICENSE.txt).
+
+---
+
+© 2026 FPS Monitor. All rights reserved.
