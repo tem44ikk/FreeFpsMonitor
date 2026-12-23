@@ -1,31 +1,39 @@
-# Free FPS Monitor
+# FPS Monitor
 
-A lightweight FPS and hardware monitoring tool for Windows.
+A lightweight application for monitoring FPS and PC hardware performance in real time.
 
-FPS Monitor is a desktop application designed to help you monitor gaming performance and hardware temperatures in real time.
+FPS Monitor helps you track gaming performance, monitor CPU and GPU temperatures, and keep an eye on video memory usage.
+
+## Screenshots
+
+![Main window](Screenshots/main-window.png)
+
+![FPS graph](Screenshots/fps-graph.png)
+
+![Color themes](Screenshots/themes.png)
 
 ## Features
 
-- FPS Monitoring — track frames per second in games.
-- CPU Temperature — monitor processor temperature.
-- GPU Temperature — monitor graphics card temperature.
-- VRAM Usage — keep track of video memory usage.
-- FPS Graph — view FPS changes over time.
-- Low FPS Tracking — monitor low FPS values.
-- Customizable Themes — choose between several accent colors.
-- Game Detection — automatically identify the active application.
+- **FPS Monitoring** — track frames per second in games.
+- **CPU Temperature** — monitor processor temperature.
+- **GPU Temperature** — monitor graphics card temperature.
+- **VRAM Usage** — track video memory usage.
+- **FPS Graph** — view FPS changes over time.
+- **Low FPS Tracking** — monitor low FPS values.
+- **Customizable Themes** — choose between several interface colors.
+- **Game Detection** — automatically detect the active application.
 
 ## Requirements
 
-- Windows 1011 (64-bit).
+- Windows 10 or Windows 11 (64-bit).
 - Administrator privileges.
 - Compatible hardware monitoring support.
 
 ## Installation
 
-1. Download the latest installer from the [Releases](....releases) page.
-2. Run `FPS-Monitor-Setup.exe`.
-3. Follow the installation wizard.
+1. Open the [Releases](https://github.com/tem44ikk/FreeFpsMonitor/releases) page.
+2. Download `FPS-Monitor-Setup.exe` from the latest release.
+3. Run the installer and follow the instructions.
 4. Launch FPS Monitor.
 
 ## Technologies Used
@@ -38,10 +46,10 @@ FPS Monitor is a desktop application designed to help you monitor gaming perform
 
 ## Third-Party Components
 
-FPS Monitor uses third-party components
+FPS Monitor uses the following third-party components:
 
-- [PresentMon](httpsgithub.comGameTechDevPresentMon) — MIT License.
-- [LibreHardwareMonitor](httpsgithub.comLibreHardwareMonitorLibreHardwareMonitor) — Mozilla Public License 2.0.
+- [PresentMon](https://github.com/GameTechDev/PresentMon) — MIT License.
+- [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) — Mozilla Public License 2.0.
 
 See `THIRD-PARTY-NOTICES.txt` and the accompanying license files for details.
 
@@ -55,34 +63,42 @@ See [LICENSE.txt](LICENSE.txt) for the full license.
 
 ---
 
-# Free FPS Monitor (Русская версия)
+# FPS Monitor (Русская версия)
 
-Лёгкая программа для мониторинга FPS и характеристик оборудования в Windows.
+Лёгкая программа для мониторинга FPS и характеристик оборудования компьютера в реальном времени.
 
-FPS Monitor — настольное приложение, предназначенное для отслеживания производительности игр и температур комплектующих компьютера в реальном времени.
+FPS Monitor позволяет отслеживать производительность игр, контролировать температуру процессора и видеокарты, а также следить за использованием видеопамяти.
+
+## Скриншоты
+
+![Главное окно](Screenshots/main-window.png)
+
+![График FPS](Screenshots/fps-graph.png)
+
+![Цветовые темы](Screenshots/themes.png)
 
 ## Возможности
 
-- Мониторинг FPS — отслеживание количества кадров в секунду в играх.
-- Температура процессора — отображение температуры CPU.
-- Температура видеокарты — отображение температуры GPU.
-- Использование VRAM — контроль занятой видеопамяти.
-- График FPS — визуальное отображение изменения FPS во времени.
-- Отслеживание низкого FPS — отображение низких значений частоты кадров.
-- Цветовые темы — несколько вариантов оформления интерфейса.
-- Определение игры — автоматическое распознавание активного приложения.
+- **Мониторинг FPS** — отображение количества кадров в секунду в играх.
+- **Температура процессора** — мониторинг температуры CPU.
+- **Температура видеокарты** — мониторинг температуры GPU.
+- **Использование VRAM** — отслеживание занятой видеопамяти.
+- **График FPS** — отображение изменения частоты кадров в реальном времени.
+- **Отслеживание низкого FPS** — контроль просадок производительности.
+- **Цветовые темы** — несколько вариантов оформления интерфейса.
+- **Определение игры** — автоматическое распознавание активного приложения.
 
 ## Системные требования
 
-- Windows 1011 (64-разрядная версия).
+- Windows 10 или Windows 11 (64-разрядная версия).
 - Права администратора.
 - Совместимое оборудование с поддержкой мониторинга.
 
 ## Установка
 
-1. Скачайте последнюю версию установщика со страницы [Releases](....releases).
-2. Запустите `FPS-Monitor-Setup.exe`.
-3. Следуйте инструкциям мастера установки.
+1. Перейдите на страницу [Releases](https://github.com/tem44ikk/FreeFpsMonitor/releases).
+2. Скачайте `FPS-Monitor-Setup.exe` из последнего релиза.
+3. Запустите установщик и следуйте его инструкциям.
 4. Запустите FPS Monitor.
 
 ## Используемые технологии
@@ -95,17 +111,17 @@ FPS Monitor — настольное приложение, предназнач�
 
 ## Сторонние компоненты
 
-FPS Monitor использует сторонние компоненты
+В программе используются следующие сторонние компоненты:
 
-- [PresentMon](httpsgithub.comGameTechDevPresentMon) — лицензия MIT.
-- [LibreHardwareMonitor](httpsgithub.comLibreHardwareMonitorLibreHardwareMonitor) — Mozilla Public License 2.0.
+- [PresentMon](https://github.com/GameTechDev/PresentMon) — лицензия MIT.
+- [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) — Mozilla Public License 2.0.
 
-Подробнее см. `THIRD-PARTY-NOTICES.txt` и файлы лицензий.
+Подробнее см. `THIRD-PARTY-NOTICES.txt` и сопроводительные файлы лицензий.
 
 ## Лицензия
 
 FPS Monitor распространяется на условиях собственной проприетарной лицензии.
 
-Программа бесплатна для использования. Распространение программы и установщика на сторонних сайтах требует разрешения автора.
+Программа бесплатна для использования. Распространение программы и установщика на сторонних сайтах допускается только с разрешения автора.
 
 Полные условия приведены в файле [LICENSE.txt](LICENSE.txt).
